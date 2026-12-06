@@ -801,8 +801,8 @@
       "sourceUrl": "https://broadlandspizza.com/",
       "id": "broadlands-two-pizzas",
       "title": "Two large one-topping pizzas",
-      "price": 27.99,
-      "priceLabel": "$27.99",
+      "price": 29.99,
+      "priceLabel": "$29.99",
       "category": "family",
       "days": [
         0,
@@ -816,9 +816,9 @@
       "timeLabel": "Daily website offer",
       "terms": "Two large pizzas, one topping each. No day restriction or expiration is published.",
       "evidence": [
-        "27.99"
+        "29.99"
       ],
-      "lastChecked": "2026-10-24",
+      "lastChecked": "2026-12-05",
       "status": "active",
       "categories": [
         "family"
