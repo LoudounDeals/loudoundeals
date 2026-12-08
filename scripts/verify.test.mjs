@@ -131,3 +131,19 @@ test('updater saves verified dates and timestamp; failed/unsupported fetches pre
     }
   } finally { await rm(root, {recursive: true, force: true}); }
 });
+
+test('Herndon lunch records use approved sources with price- and schedule-specific daily checks', async () => {
+  const configuredRules = JSON.parse(await readFile('data/verification.json', 'utf8'));
+  const approvedHosts = JSON.parse(await readFile('data/source-hosts.json', 'utf8'));
+  const herndon = source.deals.filter(d => d.town === 'Herndon' && d.categories.includes('lunch'));
+  assert(herndon.length >= 4);
+  for (const d of herndon) {
+    assert(approvedHosts.includes(new URL(d.sourceUrl).hostname), d.id);
+    const configured = configuredRules[d.id];
+    const text = configured.evidence.join(' ');
+    assert.equal(verifyOffer(d, text, configured), null, d.id);
+    assert(verifyOffer(d, text.replaceAll(/\$\s?\d+\.\d+/g, '$99.99'), configured), d.id);
+    const schedule = configured.evidence.find(fragment => fragment.includes('11'))?.match(/11[ :]/)?.[0];
+    if (schedule) assert(verifyOffer(d, text.replaceAll(schedule, '10:'), configured), d.id);
+  }
+});
