@@ -1394,6 +1394,117 @@
       "categories": [
         "happy"
       ]
+    },
+    {
+      "town": "Herndon",
+      "category": "lunch",
+      "categories": [
+        "lunch"
+      ],
+      "lastChecked": "2026-12-08",
+      "status": "active",
+      "restaurant": "Sushi Kabuki",
+      "address": "2533 John Milton Drive, Herndon, VA 20171",
+      "sourceUrl": "https://www.sushikabuki.com/menu-1",
+      "days": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "11:00",
+      "end": "14:30",
+      "timeLabel": "Tue–Sun · 11 a.m.–2:30 p.m.",
+      "id": "kabuki-herndon-two-roll-lunch",
+      "title": "Pick two sushi rolls",
+      "price": 14.95,
+      "priceLabel": "$14.95",
+      "terms": "Choose two from the lunch roll list. The menu lists a choice of miso soup, chicken broth soup, or house salad."
+    },
+    {
+      "town": "Herndon",
+      "category": "lunch",
+      "categories": [
+        "lunch"
+      ],
+      "lastChecked": "2026-12-08",
+      "status": "active",
+      "restaurant": "Sushi Kabuki",
+      "address": "2533 John Milton Drive, Herndon, VA 20171",
+      "sourceUrl": "https://www.sushikabuki.com/menu-1",
+      "days": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "11:00",
+      "end": "14:30",
+      "timeLabel": "Tue–Sun · 11 a.m.–2:30 p.m.",
+      "id": "kabuki-herndon-chicken-teriyaki-lunch",
+      "title": "Chicken teriyaki lunch",
+      "price": 12.95,
+      "priceLabel": "$12.95",
+      "terms": "Includes stir-fried vegetables and rice. The menu lists a choice of miso soup, chicken broth soup, or house salad."
+    },
+    {
+      "town": "Herndon",
+      "category": "lunch",
+      "categories": [
+        "lunch"
+      ],
+      "lastChecked": "2026-12-08",
+      "status": "active",
+      "id": "crust-herndon-bianca-lunch",
+      "restaurant": "Crust Pizzeria Napoletana",
+      "address": "360 Elden St, Herndon, VA 20170",
+      "title": "Bianca flatbread lunch",
+      "price": 9.99,
+      "priceLabel": "$9.99 on Slice",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "start": "11:30",
+      "end": "14:30",
+      "timeLabel": "Mon–Fri · 11:30 a.m.–2:30 p.m.",
+      "terms": "Price and hours are from the Herndon location’s Slice ordering menu. Taxes and fees may apply.",
+      "sourceUrl": "https://slicelife.com/restaurants/va/herndon/20170/crust-pizzeria-napoletana-herndon/menu"
+    },
+    {
+      "town": "Herndon",
+      "category": "lunch",
+      "categories": [
+        "lunch"
+      ],
+      "lastChecked": "2026-12-08",
+      "status": "active",
+      "id": "hunan-cafe-herndon-chicken-broccoli-lunch",
+      "restaurant": "Hunan Cafe",
+      "address": "1246 Elden St, Herndon, VA 20170",
+      "title": "Chicken and broccoli lunch",
+      "price": 10.99,
+      "priceLabel": "$10.99 on BeyondMenu",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "start": "11:00",
+      "end": "15:00",
+      "timeLabel": "Mon–Sat · 11 a.m.–3 p.m.",
+      "terms": "The Herndon BeyondMenu listing includes an egg roll and fried rice. Taxes and fees may apply.",
+      "sourceUrl": "https://www.beyondmenu.com/21971/herndon/hunan-cafe---herndon-herndon-20170.aspx?r=21971"
     }
   ]
 }

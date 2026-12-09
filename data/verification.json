@@ -297,5 +297,39 @@
     "evidence": [
       "Taco Tuesday Taco ’Bout Fresh Celebrate Tuesdays the right way: 2 Traditional Tacos for $6 2 Specialty Tacos + a soft drink for $10 taco tuesday"
     ]
+  },
+  "kabuki-herndon-two-roll-lunch": {
+    "listingFingerprint": "ceaae3ca1a5aace1591e3de736355f9614b6c85c5556dfc32999521d38da0cad",
+    "reviewedAt": "2026-12-08",
+    "evidence": [
+      "Lunch Menu 11 am to 2:30 pm Tuesday to Sunday served with your choice of miso soup, chicken broth soup, or house salad",
+      "2533 John Milton Drive Herndon, Virginia 20171",
+      "Lunch Pick 2 Rolls $14.95 California Roll"
+    ]
+  },
+  "kabuki-herndon-chicken-teriyaki-lunch": {
+    "listingFingerprint": "ed78f917a231d115dfa9147f0ea235ca77d1548d192406f1838d30687c8e3d31",
+    "reviewedAt": "2026-12-08",
+    "evidence": [
+      "Lunch Menu 11 am to 2:30 pm Tuesday to Sunday served with your choice of miso soup, chicken broth soup, or house salad",
+      "2533 John Milton Drive Herndon, Virginia 20171",
+      "Lunch Special $ 12.95 Chicken Teriyaki stir-fried vegetables and rice"
+    ]
+  },
+  "crust-herndon-bianca-lunch": {
+    "listingFingerprint": "1197317896d053ac86650ef2e0ee82260045685a7f15a7071212e2d0a140e09b",
+    "reviewedAt": "2026-12-08",
+    "evidence": [
+      "Monday to Friday Lunch Specials Only available 11:30 AM - 2:30 PM Flat Bread Bianca Lunch $ 9.99",
+      "Crust Pizzeria Napoletana - Herndon 360 Elden St, Herndon, VA 20170"
+    ]
+  },
+  "hunan-cafe-herndon-chicken-broccoli-lunch": {
+    "listingFingerprint": "afa923a5d69b4a33f248264c1320c5aec42260419779f23f369065154b611451",
+    "reviewedAt": "2026-12-08",
+    "evidence": [
+      "Lunch Special list Monday-Saturday:11:00am-3:00pm. All Special Included Egg Roll & Fried Rice. 1 Chicken w. Broccoli (Lunch Sp.) $10.99",
+      "Hunan Cafe - Herndon 1246 Elden St, Herndon, VA 20170"
+    ]
   }
 }
