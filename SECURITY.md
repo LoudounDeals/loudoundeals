@@ -30,6 +30,14 @@ Our target is the applicable Level 1 requirements in **OWASP ASVS 5.0.0**, plus 
 
 The visitor receives static HTML, JavaScript and JSON. There is no application login, session, database or write API. URL filters are untrusted input. Reviewed deal data enters HTML text, attributes, embedded JSON and external links. Restaurant responses enter a privileged CI updater with repository write access and an optional search API secret. The local development server is separate from production hosting. The external feedback survey is a separate application and needs its own assessment.
 
+## December 16, 2026 verification
+
+The production build now applies the updater's exact approved-host policy to each published offer. The build stops before replacing existing output if a host is unapproved. Keep reviewed hosts in `data/source-hosts.json`. Text is inserted after asset versioning and dollar signs are preserved literally. The model validates optional field types, real calendar dates, unique days and bounded text. Search input is capped at 200 characters.
+
+The document declares a restrictive Content Security Policy before loading resources and sets a no-referrer policy. The policy permits local scripts, styles, fonts and images plus data images for the favicon and artwork. The [frame-ancestors directive](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/frame-ancestors) requires a response header. HSTS, nosniff and frame protection remain hosting follow-ups. The local preview sets nosniff and verifies resolved paths including symbolic links.
+
+On Node 24, 45 tests passed, including publication failure, literal output, policy, validation and preview boundary cases. The local browser showed the default layout for duplicate template choices and treated angle brackets as search text. Show all returned 47 deals and a pizza search returned nine. All 95 external links in the all-deals view used HTTPS and new tabs had opener protection. These counts reflect the test dataset. No external feedback form was submitted.
+
 ## Coverage and open work
 
 | Area | Current evidence | Remaining verification / work |
