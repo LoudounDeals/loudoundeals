@@ -63,11 +63,12 @@ test('QA 5: an unchanged-day timer tick does not replace result elements', async
     results: {set innerHTML(value) { writes++; }}
   };
   runInNewContext(app, {
-    URLSearchParams, location: {search: '', pathname: '/', hash: ''},
+    URLSearchParams, location: {search: '?query=' + 'x'.repeat(300), pathname: '/', hash: ''},
     document: {getElementById(id) { return nodes[id] ??= {addEventListener() {}}; }},
     history: {replaceState() {}}, filterDeals: () => [], activeDeals: () => [],
     easternDate: () => date, setInterval(fn) { tick = fn; }
   });
+  assert.equal(elements.query.value.length, 200);
   const initialWrites = writes;
   assert.equal(typeof tick, 'function');
   tick(); tick();
